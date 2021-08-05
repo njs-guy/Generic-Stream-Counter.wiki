@@ -1,11 +1,10 @@
 # Features
-* Options menu (WIP)
+* Options menu (WIP, change output and preview font)
 * Universal hotkeys
 * Dark mode
 
 # Fixes/improvements
 * Single instance
-* Default output to same directory as exe
 
 # Misc
 * Logo (WIP)
