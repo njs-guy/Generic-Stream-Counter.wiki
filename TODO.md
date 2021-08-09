@@ -1,5 +1,4 @@
 # Features
-* Options menu (WIP, change output and preview font)
 * Universal hotkeys
 * Dark mode
 
