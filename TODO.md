@@ -8,7 +8,6 @@
 * Ask to save unsaved settings when options are closed
 
 # Misc
-* Logo (WIP)
 * Screenshots
 * GIF demonstration
 * Better readme
